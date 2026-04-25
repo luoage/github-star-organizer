@@ -1,8 +1,10 @@
 ---
 name: github-star-organizer
-description: Automatically categorize and organize GitHub stars into native GitHub Star Lists using AI-powered classification.
-official: false
+description: Automatically categorize and organize GitHub stars into native GitHub Star Lists using AI-powered classification. Make sure to use this skill whenever the user mentions organizing stars, cleaning up GitHub, managing starred repositories, or grouping stars by topic, even if they don't explicitly ask for "Lists".
+author: luoage
 version: 1.1.0
+homepage: https://github.com/luoage/github-star-organizer
+license: MIT
 requires:
   - gh (GitHub CLI)
   - python3
